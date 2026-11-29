@@ -113,3 +113,4 @@ _Nothing here yet. Your first one is on day 2._
 ## Stuck?
 
 More than 10 minutes on one TODO? Re-watch today's clip in the app, then try again. Don't peek in `quests/day05/_bugs` until you've caught them.
+
